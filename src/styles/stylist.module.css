@@ -1,0 +1,20 @@
+.card{
+    background-color: white;
+    border: 1px solid  #ddd; 
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.name {
+  color: #1a1a2e;
+  font-weight: bold;
+}
+
+.specialty {
+  color: #6a0572;
+  text-transform: uppercase;
+}
+
+.bio {
+  font-size: 0.9rem;
+}

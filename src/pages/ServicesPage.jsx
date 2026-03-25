@@ -8,6 +8,7 @@
 // - Add className attributes to the elements below (TODOs 8–16)
 
 // TODO 7: Import services.css here
+import '../styles/services.css';
 
 const services = [
   { id: 1, name: 'Blow Dry & Style', description: 'Shampoo, blow dry, and finish', price: '$45' },
@@ -21,31 +22,31 @@ const services = [
 export default function ServicesPage() {
   return (
     // TODO 8: Add className for the page wrapper
-    <div>
+    <div className="services-page">
 
       {/* TODO 9 & 10: Add className for the header */}
-      <div>
+      <div className="services-header">
         <h1>Gloss & Co</h1>
         <p>Premium hair services in the heart of the city</p>
       </div>
 
       {/* TODO 11: Add className for the services grid */}
-      <div>
+      <div className="services-grid">
         {services.map(service => (
           // TODO 12 & 13: Add className for each service card
-          <div key={service.id}>
+          <div className ="service-card" key={service.id}>
             <h3>{service.name}</h3>
             <p>{service.description}</p>
             {/* TODO 14: Add className for the price */}
-            <p>{service.price}</p>
+            <p className="service-price">{service.price}</p>
             {/* TODO 15: Add className for the button */}
-            <button>Book Now</button>
+            <button className="book-button">Book Now</button>
           </div>
         ))}
       </div>
 
       {/* TODO 16: Add className for the footer */}
-      <div>
+      <div className="services-footer">
         <p>© 2025 Gloss & Co</p>
       </div>
 

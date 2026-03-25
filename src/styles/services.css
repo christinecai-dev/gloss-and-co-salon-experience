@@ -1,0 +1,67 @@
+.services-page{
+    max-width: 860px;
+    margin: 0 auto; /*centers the wrapper horizontally*/
+    padding: 2rem;
+    font-family: sans-serif;
+}
+
+.services-header{
+    background-color: #1a1a2e;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.services-header h1{
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.services-header p{
+    opacity: 0.8;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1.5rem;
+}
+
+.service-card{
+    background-color: #f9f6ff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.service-card h3{
+    color: #1a1a2e;
+    margin-top: 0;
+}
+
+.service-price{
+    font-weight: bold;
+    color: #6a0572;
+    font-size: 1.2rem;
+}
+
+.book-button{
+    background-color: #6a0572;
+    color: white;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.book-button:hover{
+    background-color: #4e0454; 
+}
+
+.services-footer{
+    text-align: center;
+    color: grey;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
